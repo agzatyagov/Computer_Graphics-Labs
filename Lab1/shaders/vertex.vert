@@ -13,5 +13,5 @@ layout(std140, set = 0, binding = 0) uniform UBO {
 
 void main() {
     gl_Position = ubo.proj * ubo.view * ubo.model * vec4(inPos, 1.0);
-    outColor = inColor;
+    outCol = vec3(0.5, 0.5, 0.8);
 }
